@@ -27,10 +27,10 @@ namespace Group16_Lu_Cheng_QGame
         // Delimiter for separating the cell values
         private const string FILE_DELIMITER = ",";
 
-        private const int INIT_TOP = 100;
-        private const int INIT_LEFT = 100;
-        private const int CELL_SIZE = 100;
-        private const int CELL_GAP = 5;
+        private const int INIT_TOP = 70;
+        private const int INIT_LEFT = 70;
+        private const int CELL_SIZE = 70;
+        private const int CELL_GAP = 3;
 
         public PlayForm()
         {
@@ -376,7 +376,7 @@ namespace Group16_Lu_Cheng_QGame
                     {
                         RemoveBox();
                     }
-                    else 
+                    else
                     {
                         //move box to new cell
                         PictureBox cell = Controls.Find($"{CELL_PREFIX}{CELL_DELIMITER}{i + 1}{CELL_DELIMITER}{column}", true)[0] as PictureBox;
@@ -426,7 +426,7 @@ namespace Group16_Lu_Cheng_QGame
                     {
                         RemoveBox();
                     }
-                    else 
+                    else
                     {
                         //move box to new cell
                         PictureBox cell = Controls.Find($"{CELL_PREFIX}{CELL_DELIMITER}{i - 1}{CELL_DELIMITER}{column}", true)[0] as PictureBox;
@@ -435,7 +435,7 @@ namespace Group16_Lu_Cheng_QGame
                     }
                     break;
                 }
-                else if (i == gameGrid.GetLength(0) -1)
+                else if (i == gameGrid.GetLength(0) - 1)
                 {
                     //move box to new cell
                     PictureBox cell = Controls.Find($"{CELL_PREFIX}{CELL_DELIMITER}{i}{CELL_DELIMITER}{column}", true)[0] as PictureBox;
@@ -443,7 +443,7 @@ namespace Group16_Lu_Cheng_QGame
                     SetDestinationCellImage(cell, selectBoxType);
                 }
             }
-            
+
         }
 
         private void btnLeftArrow_Click(object sender, EventArgs e)
@@ -476,11 +476,11 @@ namespace Group16_Lu_Cheng_QGame
                     {
                         RemoveBox();
                     }
-                    else 
+                    else
                     {
                         //move box to new cell
-                        PictureBox cell = Controls.Find($"{CELL_PREFIX}{CELL_DELIMITER}{row}{CELL_DELIMITER}{j+1}", true)[0] as PictureBox;
-                        gameGrid[row, j+1] = selectBoxType;
+                        PictureBox cell = Controls.Find($"{CELL_PREFIX}{CELL_DELIMITER}{row}{CELL_DELIMITER}{j + 1}", true)[0] as PictureBox;
+                        gameGrid[row, j + 1] = selectBoxType;
                         SetDestinationCellImage(cell, selectBoxType);
                     }
                     break;
@@ -525,11 +525,11 @@ namespace Group16_Lu_Cheng_QGame
                     {
                         RemoveBox();
                     }
-                    else 
+                    else
                     {
                         //move box to new cell
-                        PictureBox cell = Controls.Find($"{CELL_PREFIX}{CELL_DELIMITER}{row}{CELL_DELIMITER}{j-1}", true)[0] as PictureBox;
-                        gameGrid[row, j-1] = selectBoxType;
+                        PictureBox cell = Controls.Find($"{CELL_PREFIX}{CELL_DELIMITER}{row}{CELL_DELIMITER}{j - 1}", true)[0] as PictureBox;
+                        gameGrid[row, j - 1] = selectBoxType;
                         SetDestinationCellImage(cell, selectBoxType);
                     }
                     break;
@@ -544,7 +544,7 @@ namespace Group16_Lu_Cheng_QGame
             }
         }
 
-        private void RemoveBox() 
+        private void RemoveBox()
         {
             // update selected box object
             currentSelectedBox = null;
@@ -556,7 +556,7 @@ namespace Group16_Lu_Cheng_QGame
 
             txtBoxNumber.Text = boxNumber.ToString();
 
-            if (boxNumber == 0) 
+            if (boxNumber == 0)
             {
                 ShowInformation("This level has been end", "Game over");
                 ClearGameData();

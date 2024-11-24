@@ -35,10 +35,10 @@ namespace Group16_Lu_Cheng_QGame
         // Constants for generating the grid
         private const int MIN_GRID_SIZE = 5;
         private const int MAX_GRID_SIZE = 15;
-        private const int INIT_TOP = 100;
-        private const int INIT_LEFT = 100;
-        private const int CELL_SIZE = 100;
-        private const int CELL_GAP = 5;
+        private const int INIT_TOP = 70;
+        private const int INIT_LEFT = 70;
+        private const int CELL_SIZE = 70;
+        private const int CELL_GAP = 3;
 
         /// <summary>
         /// Constructor
@@ -151,7 +151,7 @@ namespace Group16_Lu_Cheng_QGame
                     panelMain.Controls.RemoveAt(i);
                 }
             }
-            
+
             // Reset the grid array
             gameGrid = null;
         }
