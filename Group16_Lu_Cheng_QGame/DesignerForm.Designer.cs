@@ -75,12 +75,12 @@
             tableLayoutPanel.Controls.Add(panelMain, 1, 1);
             tableLayoutPanel.Dock = DockStyle.Fill;
             tableLayoutPanel.Location = new Point(0, 0);
-            tableLayoutPanel.Margin = new Padding(4, 3, 4, 3);
+            tableLayoutPanel.Margin = new Padding(3, 2, 3, 2);
             tableLayoutPanel.Name = "tableLayoutPanel";
             tableLayoutPanel.RowCount = 2;
             tableLayoutPanel.RowStyles.Add(new RowStyle(SizeType.Percent, 10F));
             tableLayoutPanel.RowStyles.Add(new RowStyle(SizeType.Percent, 90F));
-            tableLayoutPanel.Size = new Size(2467, 1759);
+            tableLayoutPanel.Size = new Size(1878, 1344);
             tableLayoutPanel.TabIndex = 1;
             // 
             // panelTop
@@ -96,21 +96,20 @@
             panelTop.Controls.Add(btnExit);
             panelTop.Controls.Add(btnLoad);
             panelTop.Controls.Add(lblDesigner);
-            panelTop.Dock = DockStyle.Top;
-            panelTop.Location = new Point(4, 3);
-            panelTop.Margin = new Padding(4, 3, 4, 3);
+            panelTop.Dock = DockStyle.Fill;
+            panelTop.Location = new Point(3, 2);
+            panelTop.Margin = new Padding(3, 2, 3, 2);
             panelTop.Name = "panelTop";
-            panelTop.Size = new Size(2459, 169);
+            panelTop.Size = new Size(1872, 130);
             panelTop.TabIndex = 0;
             // 
             // lblColumns
             // 
             lblColumns.Font = new Font("Bahnschrift", 14F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblColumns.ForeColor = Color.White;
-            lblColumns.Location = new Point(950, 61);
-            lblColumns.Margin = new Padding(4, 0, 4, 0);
+            lblColumns.Location = new Point(731, 48);
             lblColumns.Name = "lblColumns";
-            lblColumns.Size = new Size(164, 47);
+            lblColumns.Size = new Size(126, 37);
             lblColumns.TabIndex = 26;
             lblColumns.Text = "Columns";
             // 
@@ -118,10 +117,9 @@
             // 
             lblRows.Font = new Font("Bahnschrift", 14F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblRows.ForeColor = Color.White;
-            lblRows.Location = new Point(624, 61);
-            lblRows.Margin = new Padding(4, 0, 4, 0);
+            lblRows.Location = new Point(480, 48);
             lblRows.Name = "lblRows";
-            lblRows.Size = new Size(108, 47);
+            lblRows.Size = new Size(83, 37);
             lblRows.TabIndex = 25;
             lblRows.Text = "Rows";
             // 
@@ -132,10 +130,10 @@
             comboBoxColumns.Font = new Font("Bahnschrift", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             comboBoxColumns.ForeColor = Color.White;
             comboBoxColumns.FormattingEnabled = true;
-            comboBoxColumns.Location = new Point(1122, 62);
-            comboBoxColumns.Margin = new Padding(4, 3, 4, 3);
+            comboBoxColumns.Location = new Point(863, 48);
+            comboBoxColumns.Margin = new Padding(3, 2, 3, 2);
             comboBoxColumns.Name = "comboBoxColumns";
-            comboBoxColumns.Size = new Size(181, 47);
+            comboBoxColumns.Size = new Size(140, 37);
             comboBoxColumns.TabIndex = 24;
             // 
             // comboBoxRows
@@ -145,10 +143,10 @@
             comboBoxRows.Font = new Font("Bahnschrift", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             comboBoxRows.ForeColor = Color.White;
             comboBoxRows.FormattingEnabled = true;
-            comboBoxRows.Location = new Point(740, 61);
-            comboBoxRows.Margin = new Padding(4, 3, 4, 3);
+            comboBoxRows.Location = new Point(569, 48);
+            comboBoxRows.Margin = new Padding(3, 2, 3, 2);
             comboBoxRows.Name = "comboBoxRows";
-            comboBoxRows.Size = new Size(181, 47);
+            comboBoxRows.Size = new Size(140, 37);
             comboBoxRows.TabIndex = 23;
             // 
             // btnSave
@@ -156,14 +154,14 @@
             btnSave.BackColor = Color.FromArgb(46, 204, 113);
             btnSave.FlatAppearance.BorderSize = 0;
             btnSave.FlatStyle = FlatStyle.Flat;
-            btnSave.Font = new Font("Bahnschrift", 14F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnSave.Font = new Font("Bahnschrift", 13F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnSave.ForeColor = Color.White;
             btnSave.Image = Properties.Resources.Save;
             btnSave.ImageAlign = ContentAlignment.TopCenter;
-            btnSave.Location = new Point(1760, 11);
-            btnSave.Margin = new Padding(4, 3, 4, 3);
+            btnSave.Location = new Point(1354, 15);
+            btnSave.Margin = new Padding(3, 2, 3, 2);
             btnSave.Name = "btnSave";
-            btnSave.Size = new Size(182, 141);
+            btnSave.Size = new Size(130, 100);
             btnSave.TabIndex = 22;
             btnSave.Text = "Save";
             btnSave.TextAlign = ContentAlignment.BottomCenter;
@@ -175,14 +173,14 @@
             btnGenerate.BackColor = Color.FromArgb(252, 182, 12);
             btnGenerate.FlatAppearance.BorderSize = 0;
             btnGenerate.FlatStyle = FlatStyle.Flat;
-            btnGenerate.Font = new Font("Bahnschrift", 14F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnGenerate.Font = new Font("Bahnschrift", 13F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnGenerate.ForeColor = Color.White;
             btnGenerate.Image = Properties.Resources.Generate;
             btnGenerate.ImageAlign = ContentAlignment.TopCenter;
-            btnGenerate.Location = new Point(1334, 11);
-            btnGenerate.Margin = new Padding(4, 3, 4, 3);
+            btnGenerate.Location = new Point(1026, 15);
+            btnGenerate.Margin = new Padding(3, 2, 3, 2);
             btnGenerate.Name = "btnGenerate";
-            btnGenerate.Size = new Size(182, 141);
+            btnGenerate.Size = new Size(130, 100);
             btnGenerate.TabIndex = 21;
             btnGenerate.Text = "Generate";
             btnGenerate.TextAlign = ContentAlignment.BottomCenter;
@@ -194,14 +192,14 @@
             btnExit.BackColor = Color.FromArgb(231, 76, 60);
             btnExit.FlatAppearance.BorderSize = 0;
             btnExit.FlatStyle = FlatStyle.Flat;
-            btnExit.Font = new Font("Bahnschrift", 14F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnExit.Font = new Font("Bahnschrift", 13F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnExit.ForeColor = Color.White;
             btnExit.Image = Properties.Resources.ExitDesigner;
             btnExit.ImageAlign = ContentAlignment.TopCenter;
-            btnExit.Location = new Point(1973, 11);
-            btnExit.Margin = new Padding(4, 3, 4, 3);
+            btnExit.Location = new Point(1518, 15);
+            btnExit.Margin = new Padding(3, 2, 3, 2);
             btnExit.Name = "btnExit";
-            btnExit.Size = new Size(182, 141);
+            btnExit.Size = new Size(130, 100);
             btnExit.TabIndex = 20;
             btnExit.Text = "Exit";
             btnExit.TextAlign = ContentAlignment.BottomCenter;
@@ -213,14 +211,14 @@
             btnLoad.BackColor = Color.FromArgb(52, 152, 219);
             btnLoad.FlatAppearance.BorderSize = 0;
             btnLoad.FlatStyle = FlatStyle.Flat;
-            btnLoad.Font = new Font("Bahnschrift", 14F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnLoad.Font = new Font("Bahnschrift", 13F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnLoad.ForeColor = Color.White;
             btnLoad.Image = Properties.Resources.Load;
             btnLoad.ImageAlign = ContentAlignment.TopCenter;
-            btnLoad.Location = new Point(1547, 11);
-            btnLoad.Margin = new Padding(4, 3, 4, 3);
+            btnLoad.Location = new Point(1190, 15);
+            btnLoad.Margin = new Padding(3, 2, 3, 2);
             btnLoad.Name = "btnLoad";
-            btnLoad.Size = new Size(182, 141);
+            btnLoad.Size = new Size(130, 100);
             btnLoad.TabIndex = 19;
             btnLoad.Text = "Load";
             btnLoad.TextAlign = ContentAlignment.BottomCenter;
@@ -229,14 +227,13 @@
             // 
             // lblDesigner
             // 
-            lblDesigner.Dock = DockStyle.Left;
+            lblDesigner.Dock = DockStyle.Fill;
             lblDesigner.Font = new Font("Bahnschrift", 24F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblDesigner.ForeColor = Color.White;
             lblDesigner.Location = new Point(0, 0);
-            lblDesigner.Margin = new Padding(4, 0, 4, 0);
             lblDesigner.Name = "lblDesigner";
-            lblDesigner.Padding = new Padding(26, 0, 0, 0);
-            lblDesigner.Size = new Size(487, 169);
+            lblDesigner.Padding = new Padding(20, 0, 0, 0);
+            lblDesigner.Size = new Size(1872, 130);
             lblDesigner.TabIndex = 0;
             lblDesigner.Text = "Designer";
             lblDesigner.TextAlign = ContentAlignment.MiddleLeft;
@@ -253,21 +250,20 @@
             panelLeft.Controls.Add(btnRedDoor);
             panelLeft.Controls.Add(btnWall);
             panelLeft.Controls.Add(btnNone);
-            panelLeft.Dock = DockStyle.Left;
-            panelLeft.Location = new Point(4, 178);
-            panelLeft.Margin = new Padding(4, 3, 4, 3);
+            panelLeft.Dock = DockStyle.Fill;
+            panelLeft.Location = new Point(3, 136);
+            panelLeft.Margin = new Padding(3, 2, 3, 2);
             panelLeft.Name = "panelLeft";
-            panelLeft.Size = new Size(484, 1578);
+            panelLeft.Size = new Size(369, 1206);
             panelLeft.TabIndex = 1;
             // 
             // lblToolbox
             // 
             lblToolbox.Font = new Font("Bahnschrift", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblToolbox.ForeColor = Color.White;
-            lblToolbox.Location = new Point(-4, 0);
-            lblToolbox.Margin = new Padding(4, 0, 4, 0);
+            lblToolbox.Location = new Point(-3, 0);
             lblToolbox.Name = "lblToolbox";
-            lblToolbox.Size = new Size(484, 169);
+            lblToolbox.Size = new Size(372, 132);
             lblToolbox.TabIndex = 10;
             lblToolbox.Text = "Toolbox";
             lblToolbox.TextAlign = ContentAlignment.MiddleCenter;
@@ -281,10 +277,10 @@
             btnBlueBox.ForeColor = Color.White;
             btnBlueBox.Image = Properties.Resources.BlueBox;
             btnBlueBox.ImageAlign = ContentAlignment.MiddleLeft;
-            btnBlueBox.Location = new Point(14, 813);
-            btnBlueBox.Margin = new Padding(4, 3, 4, 3);
+            btnBlueBox.Location = new Point(11, 635);
+            btnBlueBox.Margin = new Padding(3, 2, 3, 2);
             btnBlueBox.Name = "btnBlueBox";
-            btnBlueBox.Size = new Size(455, 103);
+            btnBlueBox.Size = new Size(350, 80);
             btnBlueBox.TabIndex = 18;
             btnBlueBox.Text = "Blue Box";
             btnBlueBox.UseVisualStyleBackColor = false;
@@ -299,10 +295,10 @@
             btnGreenBox.ForeColor = Color.White;
             btnGreenBox.Image = Properties.Resources.GreenBox;
             btnGreenBox.ImageAlign = ContentAlignment.MiddleLeft;
-            btnGreenBox.Location = new Point(14, 941);
-            btnGreenBox.Margin = new Padding(4, 3, 4, 3);
+            btnGreenBox.Location = new Point(11, 735);
+            btnGreenBox.Margin = new Padding(3, 2, 3, 2);
             btnGreenBox.Name = "btnGreenBox";
-            btnGreenBox.Size = new Size(455, 103);
+            btnGreenBox.Size = new Size(350, 80);
             btnGreenBox.TabIndex = 17;
             btnGreenBox.Text = "Green Box";
             btnGreenBox.UseVisualStyleBackColor = false;
@@ -317,10 +313,10 @@
             btnRedBox.ForeColor = Color.White;
             btnRedBox.Image = Properties.Resources.RedBox;
             btnRedBox.ImageAlign = ContentAlignment.MiddleLeft;
-            btnRedBox.Location = new Point(14, 1069);
-            btnRedBox.Margin = new Padding(4, 3, 4, 3);
+            btnRedBox.Location = new Point(11, 835);
+            btnRedBox.Margin = new Padding(3, 2, 3, 2);
             btnRedBox.Name = "btnRedBox";
-            btnRedBox.Size = new Size(455, 103);
+            btnRedBox.Size = new Size(350, 80);
             btnRedBox.TabIndex = 16;
             btnRedBox.Text = "Red Box";
             btnRedBox.UseVisualStyleBackColor = false;
@@ -335,10 +331,10 @@
             btnBlueDoor.ForeColor = Color.White;
             btnBlueDoor.Image = Properties.Resources.BlueDoor;
             btnBlueDoor.ImageAlign = ContentAlignment.MiddleLeft;
-            btnBlueDoor.Location = new Point(14, 429);
-            btnBlueDoor.Margin = new Padding(4, 3, 4, 3);
+            btnBlueDoor.Location = new Point(11, 335);
+            btnBlueDoor.Margin = new Padding(3, 2, 3, 2);
             btnBlueDoor.Name = "btnBlueDoor";
-            btnBlueDoor.Size = new Size(455, 103);
+            btnBlueDoor.Size = new Size(350, 80);
             btnBlueDoor.TabIndex = 15;
             btnBlueDoor.Text = "Blue Door";
             btnBlueDoor.UseVisualStyleBackColor = false;
@@ -353,10 +349,10 @@
             btnGreenDoor.ForeColor = Color.White;
             btnGreenDoor.Image = Properties.Resources.GreenDoor;
             btnGreenDoor.ImageAlign = ContentAlignment.MiddleLeft;
-            btnGreenDoor.Location = new Point(14, 557);
-            btnGreenDoor.Margin = new Padding(4, 3, 4, 3);
+            btnGreenDoor.Location = new Point(11, 435);
+            btnGreenDoor.Margin = new Padding(3, 2, 3, 2);
             btnGreenDoor.Name = "btnGreenDoor";
-            btnGreenDoor.Size = new Size(455, 103);
+            btnGreenDoor.Size = new Size(350, 80);
             btnGreenDoor.TabIndex = 14;
             btnGreenDoor.Text = "Green Door";
             btnGreenDoor.UseVisualStyleBackColor = false;
@@ -371,10 +367,10 @@
             btnRedDoor.ForeColor = Color.White;
             btnRedDoor.Image = Properties.Resources.RedDoor;
             btnRedDoor.ImageAlign = ContentAlignment.MiddleLeft;
-            btnRedDoor.Location = new Point(14, 685);
-            btnRedDoor.Margin = new Padding(4, 3, 4, 3);
+            btnRedDoor.Location = new Point(11, 535);
+            btnRedDoor.Margin = new Padding(3, 2, 3, 2);
             btnRedDoor.Name = "btnRedDoor";
-            btnRedDoor.Size = new Size(455, 103);
+            btnRedDoor.Size = new Size(350, 80);
             btnRedDoor.TabIndex = 13;
             btnRedDoor.Text = "Red Door";
             btnRedDoor.UseVisualStyleBackColor = false;
@@ -389,10 +385,10 @@
             btnWall.ForeColor = Color.White;
             btnWall.Image = Properties.Resources.Wall;
             btnWall.ImageAlign = ContentAlignment.MiddleLeft;
-            btnWall.Location = new Point(14, 301);
-            btnWall.Margin = new Padding(4, 3, 4, 3);
+            btnWall.Location = new Point(11, 235);
+            btnWall.Margin = new Padding(3, 2, 3, 2);
             btnWall.Name = "btnWall";
-            btnWall.Size = new Size(455, 103);
+            btnWall.Size = new Size(350, 80);
             btnWall.TabIndex = 12;
             btnWall.Text = "Wall";
             btnWall.UseVisualStyleBackColor = false;
@@ -407,10 +403,10 @@
             btnNone.ForeColor = Color.White;
             btnNone.Image = Properties.Resources.None;
             btnNone.ImageAlign = ContentAlignment.MiddleLeft;
-            btnNone.Location = new Point(14, 173);
-            btnNone.Margin = new Padding(4, 3, 4, 3);
+            btnNone.Location = new Point(11, 135);
+            btnNone.Margin = new Padding(3, 2, 3, 2);
             btnNone.Name = "btnNone";
-            btnNone.Size = new Size(455, 103);
+            btnNone.Size = new Size(350, 80);
             btnNone.TabIndex = 11;
             btnNone.Text = "None";
             btnNone.UseVisualStyleBackColor = false;
@@ -421,10 +417,10 @@
             panelMain.AutoScroll = true;
             tableLayoutPanel.SetColumnSpan(panelMain, 8);
             panelMain.Dock = DockStyle.Fill;
-            panelMain.Location = new Point(497, 178);
-            panelMain.Margin = new Padding(4, 3, 4, 3);
+            panelMain.Location = new Point(378, 136);
+            panelMain.Margin = new Padding(3, 2, 3, 2);
             panelMain.Name = "panelMain";
-            panelMain.Size = new Size(1966, 1578);
+            panelMain.Size = new Size(1497, 1206);
             panelMain.TabIndex = 2;
             // 
             // openFileDialog
@@ -433,11 +429,11 @@
             // 
             // DesignerForm
             // 
-            AutoScaleDimensions = new SizeF(13F, 32F);
+            AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(2467, 1759);
+            ClientSize = new Size(1878, 1344);
             Controls.Add(tableLayoutPanel);
-            Margin = new Padding(4, 3, 4, 3);
+            Margin = new Padding(3, 2, 3, 2);
             Name = "DesignerForm";
             Text = "Group16_Lu_Cheng_QGame";
             tableLayoutPanel.ResumeLayout(false);

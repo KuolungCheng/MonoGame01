@@ -54,7 +54,7 @@
             tableLayoutPanel.Controls.Add(lblQGame, 1, 1);
             tableLayoutPanel.Dock = DockStyle.Fill;
             tableLayoutPanel.Location = new Point(0, 0);
-            tableLayoutPanel.Margin = new Padding(4, 3, 4, 3);
+            tableLayoutPanel.Margin = new Padding(3, 2, 3, 2);
             tableLayoutPanel.Name = "tableLayoutPanel";
             tableLayoutPanel.RowCount = 5;
             tableLayoutPanel.RowStyles.Add(new RowStyle(SizeType.Percent, 20F));
@@ -62,21 +62,20 @@
             tableLayoutPanel.RowStyles.Add(new RowStyle(SizeType.Percent, 20F));
             tableLayoutPanel.RowStyles.Add(new RowStyle(SizeType.Percent, 20F));
             tableLayoutPanel.RowStyles.Add(new RowStyle(SizeType.Percent, 20F));
-            tableLayoutPanel.Size = new Size(1780, 855);
+            tableLayoutPanel.Size = new Size(1369, 668);
             tableLayoutPanel.TabIndex = 0;
             // 
             // lblControlPanel
             // 
             lblControlPanel.BackColor = Color.FromArgb(50, 50, 50);
             tableLayoutPanel.SetColumnSpan(lblControlPanel, 6);
-            lblControlPanel.Dock = DockStyle.Top;
+            lblControlPanel.Dock = DockStyle.Fill;
             lblControlPanel.Font = new Font("Bahnschrift", 24F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblControlPanel.ForeColor = Color.White;
-            lblControlPanel.Location = new Point(4, 0);
-            lblControlPanel.Margin = new Padding(4, 0, 4, 0);
+            lblControlPanel.Location = new Point(3, 0);
             lblControlPanel.Name = "lblControlPanel";
-            lblControlPanel.Padding = new Padding(26, 0, 0, 0);
-            lblControlPanel.Size = new Size(1772, 169);
+            lblControlPanel.Padding = new Padding(20, 0, 0, 0);
+            lblControlPanel.Size = new Size(1363, 133);
             lblControlPanel.TabIndex = 0;
             lblControlPanel.Text = "Control Panel";
             lblControlPanel.TextAlign = ContentAlignment.MiddleLeft;
@@ -85,17 +84,17 @@
             // 
             btnDesign.BackColor = Color.FromArgb(52, 152, 219);
             tableLayoutPanel.SetColumnSpan(btnDesign, 2);
-            btnDesign.Dock = DockStyle.Bottom;
+            btnDesign.Dock = DockStyle.Fill;
             btnDesign.FlatAppearance.BorderSize = 0;
             btnDesign.FlatStyle = FlatStyle.Flat;
             btnDesign.Font = new Font("Bahnschrift", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnDesign.ForeColor = Color.White;
             btnDesign.Image = Properties.Resources.Design;
             btnDesign.ImageAlign = ContentAlignment.MiddleLeft;
-            btnDesign.Location = new Point(4, 687);
-            btnDesign.Margin = new Padding(4, 3, 4, 3);
+            btnDesign.Location = new Point(3, 534);
+            btnDesign.Margin = new Padding(3, 2, 3, 2);
             btnDesign.Name = "btnDesign";
-            btnDesign.Size = new Size(584, 165);
+            btnDesign.Size = new Size(450, 132);
             btnDesign.TabIndex = 1;
             btnDesign.Text = "Design";
             btnDesign.UseVisualStyleBackColor = false;
@@ -105,17 +104,17 @@
             // 
             btnPlay.BackColor = Color.FromArgb(46, 204, 113);
             tableLayoutPanel.SetColumnSpan(btnPlay, 2);
-            btnPlay.Dock = DockStyle.Bottom;
+            btnPlay.Dock = DockStyle.Fill;
             btnPlay.FlatAppearance.BorderSize = 0;
             btnPlay.FlatStyle = FlatStyle.Flat;
             btnPlay.Font = new Font("Bahnschrift", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnPlay.ForeColor = Color.White;
             btnPlay.Image = Properties.Resources.Play;
             btnPlay.ImageAlign = ContentAlignment.MiddleLeft;
-            btnPlay.Location = new Point(596, 687);
-            btnPlay.Margin = new Padding(4, 3, 4, 3);
+            btnPlay.Location = new Point(459, 534);
+            btnPlay.Margin = new Padding(3, 2, 3, 2);
             btnPlay.Name = "btnPlay";
-            btnPlay.Size = new Size(584, 165);
+            btnPlay.Size = new Size(450, 132);
             btnPlay.TabIndex = 2;
             btnPlay.Text = "Play";
             btnPlay.UseVisualStyleBackColor = false;
@@ -125,17 +124,17 @@
             // 
             btnExit.BackColor = Color.FromArgb(231, 76, 60);
             tableLayoutPanel.SetColumnSpan(btnExit, 2);
-            btnExit.Dock = DockStyle.Bottom;
+            btnExit.Dock = DockStyle.Fill;
             btnExit.FlatAppearance.BorderSize = 0;
             btnExit.FlatStyle = FlatStyle.Flat;
             btnExit.Font = new Font("Bahnschrift", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnExit.ForeColor = Color.White;
             btnExit.Image = Properties.Resources.ExitGame;
             btnExit.ImageAlign = ContentAlignment.MiddleLeft;
-            btnExit.Location = new Point(1188, 687);
-            btnExit.Margin = new Padding(4, 3, 4, 3);
+            btnExit.Location = new Point(915, 534);
+            btnExit.Margin = new Padding(3, 2, 3, 2);
             btnExit.Name = "btnExit";
-            btnExit.Size = new Size(588, 165);
+            btnExit.Size = new Size(451, 132);
             btnExit.TabIndex = 3;
             btnExit.Text = "Exit";
             btnExit.UseVisualStyleBackColor = false;
@@ -147,24 +146,23 @@
             lblQGame.Dock = DockStyle.Fill;
             lblQGame.Font = new Font("Showcard Gothic", 48F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblQGame.ForeColor = Color.FromArgb(252, 182, 12);
-            lblQGame.Location = new Point(300, 171);
-            lblQGame.Margin = new Padding(4, 0, 4, 0);
+            lblQGame.Location = new Point(231, 133);
             lblQGame.Name = "lblQGame";
             tableLayoutPanel.SetRowSpan(lblQGame, 2);
-            lblQGame.Size = new Size(1176, 342);
+            lblQGame.Size = new Size(906, 266);
             lblQGame.TabIndex = 4;
             lblQGame.Text = "QGame";
             lblQGame.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // ControlPanelForm
             // 
-            AutoScaleDimensions = new SizeF(13F, 32F);
+            AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.FromArgb(224, 224, 224);
-            ClientSize = new Size(1780, 855);
+            ClientSize = new Size(1369, 668);
             Controls.Add(tableLayoutPanel);
             ForeColor = SystemColors.ControlText;
-            Margin = new Padding(4, 3, 4, 3);
+            Margin = new Padding(3, 2, 3, 2);
             Name = "ControlPanelForm";
             Text = "Group16_Lu_Cheng_QGame";
             tableLayoutPanel.ResumeLayout(false);

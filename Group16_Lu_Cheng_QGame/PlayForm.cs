@@ -27,8 +27,8 @@ namespace Group16_Lu_Cheng_QGame
         // Delimiter for separating the cell values
         private const string FILE_DELIMITER = ",";
 
-        private const int INIT_TOP = 70;
-        private const int INIT_LEFT = 70;
+        private const int INIT_TOP = 40;
+        private const int INIT_LEFT = 40;
         private const int CELL_SIZE = 70;
         private const int CELL_GAP = 3;
 
@@ -586,6 +586,18 @@ namespace Group16_Lu_Cheng_QGame
         {
             movesNumber++;
             txtMoveNumber.Text = movesNumber.ToString();
+        }
+
+        private void btnExit_Click(object sender, EventArgs e)
+        {
+            if (MessageBox.Show(
+                "Are you sure you want to exit?",
+                "Confirm Exit",
+                MessageBoxButtons.YesNo,
+                MessageBoxIcon.Question) == DialogResult.Yes)
+            {
+                Close();
+            }
         }
     }
 }
