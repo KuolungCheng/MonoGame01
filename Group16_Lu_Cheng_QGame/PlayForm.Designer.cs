@@ -102,6 +102,7 @@
             btnUpArrow.BackColor = Color.FromArgb(50, 50, 50);
             btnUpArrow.FlatAppearance.BorderSize = 0;
             btnUpArrow.FlatStyle = FlatStyle.Flat;
+            btnUpArrow.ForeColor = Color.FromArgb(50, 50, 50);
             btnUpArrow.Image = Properties.Resources.arrowUp;
             btnUpArrow.Location = new Point(132, 420);
             btnUpArrow.Margin = new Padding(2);
@@ -128,6 +129,7 @@
             // 
             btnDownArrow.FlatAppearance.BorderSize = 0;
             btnDownArrow.FlatStyle = FlatStyle.Flat;
+            btnDownArrow.ForeColor = Color.FromArgb(50, 50, 50);
             btnDownArrow.Image = Properties.Resources.arrowDown;
             btnDownArrow.Location = new Point(132, 600);
             btnDownArrow.Margin = new Padding(2);
@@ -142,6 +144,7 @@
             btnLeftArrow.BackColor = Color.FromArgb(50, 50, 50);
             btnLeftArrow.FlatAppearance.BorderSize = 0;
             btnLeftArrow.FlatStyle = FlatStyle.Flat;
+            btnLeftArrow.ForeColor = Color.FromArgb(50, 50, 50);
             btnLeftArrow.Image = Properties.Resources.arrowLeft;
             btnLeftArrow.Location = new Point(40, 510);
             btnLeftArrow.Margin = new Padding(2);
@@ -155,6 +158,7 @@
             // 
             btnRightArrow.FlatAppearance.BorderSize = 0;
             btnRightArrow.FlatStyle = FlatStyle.Flat;
+            btnRightArrow.ForeColor = Color.FromArgb(50, 50, 50);
             btnRightArrow.Image = Properties.Resources.arrowRight;
             btnRightArrow.Location = new Point(225, 510);
             btnRightArrow.Margin = new Padding(2);

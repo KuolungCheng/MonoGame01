@@ -143,6 +143,16 @@ namespace Group16_Lu_Cheng_QGame.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap BlueBoxSelected {
+            get {
+                object obj = ResourceManager.GetObject("BlueBoxSelected", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap BlueDoor {
             get {
                 object obj = ResourceManager.GetObject("BlueDoor", resourceCulture);
@@ -236,6 +246,16 @@ namespace Group16_Lu_Cheng_QGame.Properties {
         internal static System.Drawing.Bitmap GreenBox {
             get {
                 object obj = ResourceManager.GetObject("GreenBox", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap GreenBoxSelected {
+            get {
+                object obj = ResourceManager.GetObject("GreenBoxSelected", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -343,6 +363,16 @@ namespace Group16_Lu_Cheng_QGame.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap RedBoxSelected {
+            get {
+                object obj = ResourceManager.GetObject("RedBoxSelected", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap RedDoor {
             get {
                 object obj = ResourceManager.GetObject("RedDoor", resourceCulture);
@@ -376,6 +406,16 @@ namespace Group16_Lu_Cheng_QGame.Properties {
         internal static System.Drawing.Bitmap square_white_1024 {
             get {
                 object obj = ResourceManager.GetObject("square_white_1024", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap SquareGrey {
+            get {
+                object obj = ResourceManager.GetObject("SquareGrey", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

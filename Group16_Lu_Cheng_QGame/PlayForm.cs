@@ -150,30 +150,30 @@ namespace Group16_Lu_Cheng_QGame
             switch (type)
             {
                 case GridType.None:
-                    cell.Image = Resources.square_white_1024;
+                    cell.Image = Resources.SquareGrey;
                     break;
                 case GridType.Wall:
-                    cell.Image = Resources.wall_1024;
+                    cell.Image = Resources.Wall;
                     break;
                 case GridType.RedDoor:
-                    cell.Image = Resources.red_door_1024;
+                    cell.Image = Resources.RedDoor;
                     break;
                 case GridType.GreenDoor:
-                    cell.Image = Resources.green_door_1024;
+                    cell.Image = Resources.GreenDoor;
                     break;
                 case GridType.BlueDoor:
-                    cell.Image = Resources.blue_door_1024;
+                    cell.Image = Resources.BlueDoor;
                     break;
                 case GridType.RedBox:
-                    cell.Image = Resources.red_block_1024;
+                    cell.Image = Resources.RedBox;
                     boxNumber++;
                     break;
                 case GridType.GreenBox:
-                    cell.Image = Resources.green_block_1024;
+                    cell.Image = Resources.GreenBox;
                     boxNumber++;
                     break;
                 case GridType.BlueBox:
-                    cell.Image = Resources.blue_block_1024;
+                    cell.Image = Resources.BlueBox;
                     boxNumber++;
                     break;
             }
@@ -190,13 +190,13 @@ namespace Group16_Lu_Cheng_QGame
             switch (type)
             {
                 case GridType.RedBox:
-                    cell.Image = Resources.red_box_selected_1024;
+                    cell.Image = Resources.RedBoxSelected;
                     break;
                 case GridType.GreenBox:
-                    cell.Image = Resources.green_box_selected_1024;
+                    cell.Image = Resources.GreenBoxSelected;
                     break;
                 case GridType.BlueBox:
-                    cell.Image = Resources.blue_box_selected_1024;
+                    cell.Image = Resources.BlueBoxSelected;
                     break;
             }
         }
@@ -221,7 +221,7 @@ namespace Group16_Lu_Cheng_QGame
                         Name = $"{CELL_PREFIX}{CELL_DELIMITER}{i}{CELL_DELIMITER}{j}",
                         Location = new Point(x, y),
                         Size = new Size(CELL_SIZE, CELL_SIZE),
-                        //BackColor = Color.FromArgb(100, 100, 100), // System Color: WindowsFrame
+                        BackColor = Color.FromArgb(100, 100, 100), // System Color: WindowsFrame
                         SizeMode = PictureBoxSizeMode.StretchImage
                     };
 
@@ -253,14 +253,14 @@ namespace Group16_Lu_Cheng_QGame
                 switch (gridType)
                 {
                     case GridType.RedBox:
-                        cell.Image = Resources.red_box_selected_1024;
+                        cell.Image = Resources.RedBoxSelected;
                         currentSelectedBox = cell;
 
                         resetCellImage(cell);
                         LastSelectedBox = cell;
                         break;
                     case GridType.BlueBox:
-                        cell.Image = Resources.blue_box_selected_1024;
+                        cell.Image = Resources.BlueBoxSelected;
                         currentSelectedBox = cell;
 
                         resetCellImage(cell);
@@ -268,7 +268,7 @@ namespace Group16_Lu_Cheng_QGame
 
                         break;
                     case GridType.GreenBox:
-                        cell.Image = Resources.green_box_selected_1024;
+                        cell.Image = Resources.GreenBoxSelected;
                         currentSelectedBox = cell;
 
                         resetCellImage(cell);
@@ -293,13 +293,13 @@ namespace Group16_Lu_Cheng_QGame
                 switch (gridType)
                 {
                     case GridType.RedBox:
-                        LastSelectedBox.Image = Resources.red_block_1024;
+                        LastSelectedBox.Image = Resources.RedBox;
                         break;
                     case GridType.BlueBox:
-                        LastSelectedBox.Image = Resources.blue_block_1024;
+                        LastSelectedBox.Image = Resources.BlueBox;
                         break;
                     case GridType.GreenBox:
-                        LastSelectedBox.Image = Resources.green_block_1024;
+                        LastSelectedBox.Image = Resources.GreenBox;
                         break;
                     default:
                         break;
@@ -349,7 +349,7 @@ namespace Group16_Lu_Cheng_QGame
         {
             if (currentSelectedBox == null)
             {
-                ShowError("Please firstly load one gaming map and choose one box", "Playing Game");
+                ShowError("Please load a game level first, then select a box", "Playing Game");
                 return;
             }
 
@@ -363,7 +363,7 @@ namespace Group16_Lu_Cheng_QGame
 
             //clear original box
             gameGrid[row, column] = GridType.None;
-            currentSelectedBox.Image = Resources.square_white_1024;
+            currentSelectedBox.Image = Resources.SquareGrey;
 
             for (int i = row - 1; i >= 0; i--)
             {
@@ -399,7 +399,7 @@ namespace Group16_Lu_Cheng_QGame
         {
             if (currentSelectedBox == null)
             {
-                ShowError("Please firstly load one gaming map and choose one box", "Playing Game");
+                ShowError("Please load a game level first, then select a box", "Playing Game");
                 return;
             }
 
@@ -413,7 +413,7 @@ namespace Group16_Lu_Cheng_QGame
 
             //clear original box
             gameGrid[row, column] = GridType.None;
-            currentSelectedBox.Image = Resources.square_white_1024;
+            currentSelectedBox.Image = Resources.SquareGrey;
 
             for (int i = row + 1; i < gameGrid.GetLength(0); i++)
             {
@@ -450,7 +450,7 @@ namespace Group16_Lu_Cheng_QGame
         {
             if (currentSelectedBox == null)
             {
-                ShowError("Please firstly load one gaming map and choose one box", "Playing Game");
+                ShowError("Please load a game level first, then select a box", "Playing Game");
                 return;
             }
 
@@ -464,7 +464,7 @@ namespace Group16_Lu_Cheng_QGame
 
             //clear original box
             gameGrid[row, column] = GridType.None;
-            currentSelectedBox.Image = Resources.square_white_1024;
+            currentSelectedBox.Image = Resources.SquareGrey;
 
             for (int j = column - 1; j >= 0; j--)
             {
@@ -499,7 +499,7 @@ namespace Group16_Lu_Cheng_QGame
         {
             if (currentSelectedBox == null)
             {
-                ShowError("Please firstly load one gaming map and choose one box", "Playing Game");
+                ShowError("Please load a game level first, then select a box", "Playing Game");
                 return;
             }
 
@@ -513,7 +513,7 @@ namespace Group16_Lu_Cheng_QGame
 
             //clear original box
             gameGrid[row, column] = GridType.None;
-            currentSelectedBox.Image = Resources.square_white_1024;
+            currentSelectedBox.Image = Resources.SquareGrey;
 
             for (int j = column + 1; j < gameGrid.GetLength(1); j++)
             {
@@ -558,7 +558,7 @@ namespace Group16_Lu_Cheng_QGame
 
             if (boxNumber == 0)
             {
-                ShowInformation("This level has been end", "Game over");
+                ShowInformation("Well Done! You have completed this level", "Level Complete");
                 ClearGameData();
                 ClearGrid();
             }
