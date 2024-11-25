@@ -259,7 +259,7 @@
             // 
             // lblToolbox
             // 
-            lblToolbox.Font = new Font("Bahnschrift", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblToolbox.Font = new Font("Bahnschrift", 20F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblToolbox.ForeColor = Color.White;
             lblToolbox.Location = new Point(-3, 0);
             lblToolbox.Name = "lblToolbox";

@@ -21,7 +21,10 @@ namespace Group16_Lu_Cheng_QGame
         private GridType[,] gameGrid;
 
         // Current selected game tool from Toolbox
-        private GridType gameTool = GridType.None;
+        private GridType gameTool;
+
+        // Current selected game tool button
+        private Button gameToolButton;
 
         // Prefix for naming the cell
         private const string CELL_PREFIX = "CELL";
@@ -40,6 +43,10 @@ namespace Group16_Lu_Cheng_QGame
         private const int CELL_SIZE = 70;
         private const int CELL_GAP = 3;
 
+        // Color settings for QGame
+        private Color QGAME_YELLOW = Color.FromArgb(252, 182, 12);
+        private Color QGAME_GREY = Color.FromArgb(100, 100, 100);
+
         /// <summary>
         /// Constructor
         /// </summary>
@@ -47,6 +54,7 @@ namespace Group16_Lu_Cheng_QGame
         {
             InitializeComponent();
             SetupComboBoxes();
+            ResetToolbox();
         }
 
         /// <summary>
@@ -59,6 +67,27 @@ namespace Group16_Lu_Cheng_QGame
                 comboBoxRows.Items.Add(i);
                 comboBoxColumns.Items.Add(i);
             }
+        }
+
+        /// <summary>
+        /// Reset the state of the Toolbox
+        /// </summary>
+        private void ResetToolbox()
+        {
+            string defaultToolButton = "btnNone";
+
+            // Reset the the game tool
+            gameTool = GridType.None;
+
+            // Reset the foreground color of the previous game tool button
+            if (gameToolButton != null)
+            {
+                gameToolButton.ForeColor = Color.White;
+            }
+
+            // Set the state of the current Toolbox
+            gameToolButton = panelLeft.Controls.Find(defaultToolButton, true)[0] as Button;
+            gameToolButton.ForeColor = QGAME_YELLOW;
         }
 
         /// <summary>
@@ -90,6 +119,7 @@ namespace Group16_Lu_Cheng_QGame
                 }
             }
 
+            ResetToolbox();
             CreateGrid();
         }
 
@@ -119,7 +149,7 @@ namespace Group16_Lu_Cheng_QGame
                         Name = $"{CELL_PREFIX}{CELL_DELIMITER}{i}{CELL_DELIMITER}{j}",
                         Location = new Point(x, y),
                         Size = new Size(CELL_SIZE, CELL_SIZE),
-                        BackColor = Color.FromArgb(100, 100, 100), // System Color: WindowsFrame
+                        BackColor = QGAME_GREY, // System Color: WindowsFrame
                         SizeMode = PictureBoxSizeMode.StretchImage
                     };
 
@@ -221,9 +251,20 @@ namespace Group16_Lu_Cheng_QGame
         /// <param name="e"></param>
         private void Tool_Click(object sender, EventArgs e)
         {
-            Button tool = (Button)sender;
+            Button toolButton = (Button)sender;
+
+            // Reset the foreground color of the previous game tool button
+            if (gameToolButton != null)
+            {
+                gameToolButton.ForeColor = Color.White;
+            }
+
             // Set the current game tool based on the clicked Toolbox button
-            gameTool = (GridType)Enum.Parse(typeof(GridType), tool.Text.Replace(" ", ""));
+            gameTool = (GridType)Enum.Parse(typeof(GridType), toolButton.Text.Replace(" ", ""));
+
+            // Set the foreground color of the current game tool button
+            toolButton.ForeColor = QGAME_YELLOW;
+            gameToolButton = toolButton;
         }
 
         /// <summary>

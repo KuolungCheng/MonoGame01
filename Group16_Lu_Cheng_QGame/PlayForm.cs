@@ -32,6 +32,9 @@ namespace Group16_Lu_Cheng_QGame
         private const int CELL_SIZE = 70;
         private const int CELL_GAP = 3;
 
+        // Color settings for QGame
+        private Color QGAME_GREY = Color.FromArgb(100, 100, 100);
+
         public PlayForm()
         {
             InitializeComponent();
@@ -221,7 +224,7 @@ namespace Group16_Lu_Cheng_QGame
                         Name = $"{CELL_PREFIX}{CELL_DELIMITER}{i}{CELL_DELIMITER}{j}",
                         Location = new Point(x, y),
                         Size = new Size(CELL_SIZE, CELL_SIZE),
-                        BackColor = Color.FromArgb(100, 100, 100), // System Color: WindowsFrame
+                        BackColor = QGAME_GREY, // System Color: WindowsFrame
                         SizeMode = PictureBoxSizeMode.StretchImage
                     };
 

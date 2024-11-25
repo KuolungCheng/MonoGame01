@@ -29,6 +29,7 @@
         private void InitializeComponent()
         {
             panelControl = new Panel();
+            lblGameStatus = new Label();
             txtBoxNumber = new TextBox();
             txtMoveNumber = new TextBox();
             btnUpArrow = new Button();
@@ -50,7 +51,9 @@
             // 
             // panelControl
             // 
+            panelControl.BackColor = Color.FromArgb(50, 50, 50);
             tableLayoutPanel.SetColumnSpan(panelControl, 3);
+            panelControl.Controls.Add(lblGameStatus);
             panelControl.Controls.Add(txtBoxNumber);
             panelControl.Controls.Add(txtMoveNumber);
             panelControl.Controls.Add(btnUpArrow);
@@ -67,13 +70,24 @@
             panelControl.Size = new Size(369, 1206);
             panelControl.TabIndex = 0;
             // 
+            // lblGameStatus
+            // 
+            lblGameStatus.Font = new Font("Bahnschrift", 20F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblGameStatus.ForeColor = Color.White;
+            lblGameStatus.Location = new Point(-2, 0);
+            lblGameStatus.Name = "lblGameStatus";
+            lblGameStatus.Size = new Size(372, 132);
+            lblGameStatus.TabIndex = 11;
+            lblGameStatus.Text = "Game Status";
+            lblGameStatus.TextAlign = ContentAlignment.MiddleCenter;
+            // 
             // txtBoxNumber
             // 
             txtBoxNumber.BackColor = Color.FromArgb(50, 50, 50);
             txtBoxNumber.BorderStyle = BorderStyle.None;
             txtBoxNumber.Font = new Font("Bahnschrift", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            txtBoxNumber.ForeColor = Color.White;
-            txtBoxNumber.Location = new Point(-5, 250);
+            txtBoxNumber.ForeColor = Color.FromArgb(252, 182, 12);
+            txtBoxNumber.Location = new Point(-2, 388);
             txtBoxNumber.Margin = new Padding(2);
             txtBoxNumber.Name = "txtBoxNumber";
             txtBoxNumber.ReadOnly = true;
@@ -86,13 +100,13 @@
             // 
             txtMoveNumber.BackColor = Color.FromArgb(50, 50, 50);
             txtMoveNumber.BorderStyle = BorderStyle.None;
-            txtMoveNumber.Font = new Font("Bahnschrift", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            txtMoveNumber.ForeColor = Color.White;
-            txtMoveNumber.Location = new Point(-5, 100);
+            txtMoveNumber.Font = new Font("Bahnschrift", 16F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            txtMoveNumber.ForeColor = Color.FromArgb(252, 182, 12);
+            txtMoveNumber.Location = new Point(-2, 238);
             txtMoveNumber.Margin = new Padding(2);
             txtMoveNumber.Name = "txtMoveNumber";
             txtMoveNumber.ReadOnly = true;
-            txtMoveNumber.Size = new Size(372, 44);
+            txtMoveNumber.Size = new Size(372, 39);
             txtMoveNumber.TabIndex = 4;
             txtMoveNumber.Text = "0";
             txtMoveNumber.TextAlign = HorizontalAlignment.Center;
@@ -104,7 +118,7 @@
             btnUpArrow.FlatStyle = FlatStyle.Flat;
             btnUpArrow.ForeColor = Color.FromArgb(50, 50, 50);
             btnUpArrow.Image = Properties.Resources.arrowUp;
-            btnUpArrow.Location = new Point(132, 420);
+            btnUpArrow.Location = new Point(134, 501);
             btnUpArrow.Margin = new Padding(2);
             btnUpArrow.Name = "btnUpArrow";
             btnUpArrow.Size = new Size(100, 100);
@@ -116,8 +130,8 @@
             // 
             lblBoxNumber.FlatStyle = FlatStyle.Flat;
             lblBoxNumber.Font = new Font("Bahnschrift", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblBoxNumber.ForeColor = Color.White;
-            lblBoxNumber.Location = new Point(-5, 150);
+            lblBoxNumber.ForeColor = Color.FromArgb(252, 182, 12);
+            lblBoxNumber.Location = new Point(-2, 288);
             lblBoxNumber.Margin = new Padding(2, 0, 2, 0);
             lblBoxNumber.Name = "lblBoxNumber";
             lblBoxNumber.Size = new Size(372, 90);
@@ -131,7 +145,7 @@
             btnDownArrow.FlatStyle = FlatStyle.Flat;
             btnDownArrow.ForeColor = Color.FromArgb(50, 50, 50);
             btnDownArrow.Image = Properties.Resources.arrowDown;
-            btnDownArrow.Location = new Point(132, 600);
+            btnDownArrow.Location = new Point(134, 681);
             btnDownArrow.Margin = new Padding(2);
             btnDownArrow.Name = "btnDownArrow";
             btnDownArrow.Size = new Size(100, 100);
@@ -146,7 +160,7 @@
             btnLeftArrow.FlatStyle = FlatStyle.Flat;
             btnLeftArrow.ForeColor = Color.FromArgb(50, 50, 50);
             btnLeftArrow.Image = Properties.Resources.arrowLeft;
-            btnLeftArrow.Location = new Point(40, 510);
+            btnLeftArrow.Location = new Point(42, 591);
             btnLeftArrow.Margin = new Padding(2);
             btnLeftArrow.Name = "btnLeftArrow";
             btnLeftArrow.Size = new Size(100, 100);
@@ -160,7 +174,7 @@
             btnRightArrow.FlatStyle = FlatStyle.Flat;
             btnRightArrow.ForeColor = Color.FromArgb(50, 50, 50);
             btnRightArrow.Image = Properties.Resources.arrowRight;
-            btnRightArrow.Location = new Point(225, 510);
+            btnRightArrow.Location = new Point(227, 591);
             btnRightArrow.Margin = new Padding(2);
             btnRightArrow.Name = "btnRightArrow";
             btnRightArrow.Size = new Size(100, 100);
@@ -170,9 +184,9 @@
             // 
             // lblMoveNumber
             // 
-            lblMoveNumber.Font = new Font("Bahnschrift", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblMoveNumber.ForeColor = Color.White;
-            lblMoveNumber.Location = new Point(-5, 0);
+            lblMoveNumber.Font = new Font("Bahnschrift", 16F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblMoveNumber.ForeColor = Color.FromArgb(252, 182, 12);
+            lblMoveNumber.Location = new Point(-2, 138);
             lblMoveNumber.Margin = new Padding(2, 0, 2, 0);
             lblMoveNumber.Name = "lblMoveNumber";
             lblMoveNumber.Size = new Size(372, 90);
@@ -205,23 +219,23 @@
             panelMain.BackColor = Color.FromArgb(40, 40, 40);
             tableLayoutPanel.SetColumnSpan(panelMain, 8);
             panelMain.Dock = DockStyle.Fill;
-            panelMain.Location = new Point(375, 136);
+            panelMain.Location = new Point(377, 136);
             panelMain.Margin = new Padding(2);
             panelMain.Name = "panelMain";
             tableLayoutPanel.SetRowSpan(panelMain, 4);
-            panelMain.Size = new Size(1501, 1206);
+            panelMain.Size = new Size(1499, 1206);
             panelMain.TabIndex = 1;
             // 
             // tableLayoutPanel
             // 
-            tableLayoutPanel.BackColor = Color.FromArgb(50, 50, 50);
+            tableLayoutPanel.BackColor = Color.FromArgb(40, 40, 40);
             tableLayoutPanel.ColumnCount = 11;
             tableLayoutPanel.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 6.6F));
             tableLayoutPanel.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 6.8F));
             tableLayoutPanel.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 6.6F));
             tableLayoutPanel.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 10F));
-            tableLayoutPanel.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 10F));
-            tableLayoutPanel.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 10F));
+            tableLayoutPanel.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 9.904154F));
+            tableLayoutPanel.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 10.01065F));
             tableLayoutPanel.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 10F));
             tableLayoutPanel.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 10F));
             tableLayoutPanel.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 10F));
@@ -245,6 +259,7 @@
             // 
             // panelTop
             // 
+            panelTop.BackColor = Color.FromArgb(50, 50, 50);
             tableLayoutPanel.SetColumnSpan(panelTop, 11);
             panelTop.Controls.Add(btnLoad);
             panelTop.Controls.Add(btnExit);
@@ -320,5 +335,6 @@
         private Panel panelTop;
         private Label lblPlay;
         private Button btnExit;
+        private Label lblGameStatus;
     }
 }
