@@ -35,6 +35,9 @@ namespace Group16_Lu_Cheng_QGame
         // Color settings for QGame
         private Color QGAME_GREY = Color.FromArgb(100, 100, 100);
 
+        /// <summary>
+        /// Constructor
+        /// </summary>
         public PlayForm()
         {
             InitializeComponent();
@@ -46,6 +49,11 @@ namespace Group16_Lu_Cheng_QGame
         private int boxNumber = 0;
         private int movesNumber = 0;
 
+        /// <summary>
+        /// Event handler for the Load button click event
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
         private void btnLoad_Click(object sender, EventArgs e)
         {
             using (OpenFileDialog openFileDialog = new OpenFileDialog())
@@ -59,6 +67,10 @@ namespace Group16_Lu_Cheng_QGame
             }
         }
 
+        /// <summary>
+        /// Load the level design from a file
+        /// </summary>
+        /// <pa
         private void LoadLevel(string filename)
         {
             try
@@ -148,6 +160,11 @@ namespace Group16_Lu_Cheng_QGame
             }
         }
 
+        /// <summary>
+        /// Set the image of a grid cell based on the grid type
+        /// </summary>
+        /// <param name="cell"></param>
+        /// <param name="type"></param>
         private void SetCellImage(PictureBox cell, GridType type)
         {
             switch (type)
@@ -182,6 +199,11 @@ namespace Group16_Lu_Cheng_QGame
             }
         }
 
+        /// <summary>
+        /// Set the image of the destination cell based on the grid type
+        /// </summary>
+        /// <param name="cell"></param>
+        /// <param name="type"></param>
         private void SetDestinationCellImage(PictureBox cell, GridType type)
         {
             // update selected box object
@@ -204,6 +226,9 @@ namespace Group16_Lu_Cheng_QGame
             }
         }
 
+        /// <summary>
+        /// Create a new grid based on the values of comboBoxRows and comboBoxColumns
+        /// </summary>
         private void CreateGrid(int rows, int columns)
         {
             ClearGrid();
@@ -240,6 +265,11 @@ namespace Group16_Lu_Cheng_QGame
             }
         }
 
+        /// <summary>
+        /// Event handler for the grid cell click event
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
         private void Cell_Click(object sender, EventArgs e)
         {
             PictureBox cell = (PictureBox)sender;
@@ -283,6 +313,10 @@ namespace Group16_Lu_Cheng_QGame
             }
         }
 
+        /// <summary>
+        /// Reset the image of the last selected box
+        /// </summary>
+        /// <param name="currentCell"></param>
         private void resetCellImage(PictureBox currentCell)
         {
             if (LastSelectedBox != null && LastSelectedBox.Name != currentCell.Name)
@@ -330,6 +364,11 @@ namespace Group16_Lu_Cheng_QGame
             gameGrid = null;
         }
 
+        /// <summary>
+        /// Display an information MessageBox
+        /// </summary>
+        /// <param name="text"></param>
+        /// <param name="caption"></param>
         private void ShowInformation(string text, string caption)
         {
             MessageBox.Show(
@@ -339,6 +378,11 @@ namespace Group16_Lu_Cheng_QGame
                 MessageBoxIcon.Information);
         }
 
+        /// <summary>
+        /// Display an error MessageBox
+        /// </summary>
+        /// <param name="text"></param>
+        /// <param name="caption"></param>
         private void ShowError(string text, string caption)
         {
             MessageBox.Show(
@@ -348,6 +392,11 @@ namespace Group16_Lu_Cheng_QGame
                 MessageBoxIcon.Error);
         }
 
+        /// <summary>
+        /// Event handler for the Up Arrow button click event
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
         private void btnUpArrow_Click(object sender, EventArgs e)
         {
             if (currentSelectedBox == null)
@@ -398,6 +447,11 @@ namespace Group16_Lu_Cheng_QGame
             }
         }
 
+        /// <summary>
+        /// Event handler for the Down Arrow button click event
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
         private void btnDownArrow_Click(object sender, EventArgs e)
         {
             if (currentSelectedBox == null)
@@ -449,6 +503,11 @@ namespace Group16_Lu_Cheng_QGame
 
         }
 
+        /// <summary>
+        /// Event handler for the Left Arrow button click event
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
         private void btnLeftArrow_Click(object sender, EventArgs e)
         {
             if (currentSelectedBox == null)
@@ -498,6 +557,11 @@ namespace Group16_Lu_Cheng_QGame
             }
         }
 
+        /// <summary>
+        /// Event handler for the Right Arrow button click event
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
         private void btnRightArrow_Click(object sender, EventArgs e)
         {
             if (currentSelectedBox == null)
@@ -547,6 +611,9 @@ namespace Group16_Lu_Cheng_QGame
             }
         }
 
+        /// <summary>
+        /// Remove the box from the grid
+        /// </summary>
         private void RemoveBox()
         {
             // update selected box object
@@ -567,6 +634,9 @@ namespace Group16_Lu_Cheng_QGame
             }
         }
 
+        /// <summary>
+        /// Clear the game data
+        /// </summary>
         private void ClearGameData()
         {
             boxNumber = 0;
@@ -577,6 +647,12 @@ namespace Group16_Lu_Cheng_QGame
             LastSelectedBox = null;
         }
 
+        /// <summary>
+        /// Check if the cell is empty
+        /// </summary>
+        /// <param name="row"></param>
+        /// <param name="column"></param>
+        /// <returns></returns>
         private bool IsCellNone(int row, int column)
         {
             if (gameGrid[row, column] == GridType.None)
@@ -585,12 +661,20 @@ namespace Group16_Lu_Cheng_QGame
                 return false;
         }
 
+        /// <summary>
+        /// Display the moves number
+        /// </summary>
         private void DisplayMovesNumber()
         {
             movesNumber++;
             txtMoveNumber.Text = movesNumber.ToString();
         }
 
+        /// <summary>
+        /// Exit the Play Panel
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
         private void btnExit_Click(object sender, EventArgs e)
         {
             if (MessageBox.Show(

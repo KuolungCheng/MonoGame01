@@ -8,6 +8,8 @@
  *      - Colors: Red: #E74C3C, Blue: #3498DB, Green: #2ECC71
  *   v1.1.0, 2024-10-24: Design the designer panel
  *   v1.2.0, 2024-10-26: Implement the QGame logic
+ *   v2.0.0, 2024-11-22: Implement the game play logic
+ *   v2.1.0, 2024-11-24: Design the play panel
  */
 namespace Group16_Lu_Cheng_QGame
 {
@@ -49,7 +51,7 @@ namespace Group16_Lu_Cheng_QGame
         /// </summary>
         /// <param name="sender"></param>
         /// <param name="e"></param>
-        
+
         private void btnExit_Click(object sender, EventArgs e)
         {
             if (MessageBox.Show(
